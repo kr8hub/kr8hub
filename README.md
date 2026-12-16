@@ -36,10 +36,10 @@ Nosso foco não é apenas entregar layout ou código.
 
 ##
 
-#### 🤝 Conecte-se com a KR8
+#### 🤝 Conecte-se com a KR8 Hub
 
 [<img alt="Website" src="https://img.shields.io/badge/-Website-000000?style=for-the-badge&logo=safari&logoColor=white"/>](https://www.kr8.com.br/)
-[<img alt="Linkedin" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>](https://linkedin.com/company/kr8-hub/)
+[<img alt="Linkedin" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>](https://linkedin.com/company/kr8hub/)
 [<img alt="Instagram" src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>](https://www.instagram.com/kr8.hub)
 [<img alt="Facebook" src="https://img.shields.io/badge/-Facebook-%231877F2?style=for-the-badge&logo=facebook&logoColor=white"/>](https://www.facebook.com/kr8.hub)
 [<img alt="Threads" src="https://img.shields.io/badge/-Threads-000000?style=for-the-badge&logo=threads&logoColor=white"/>](https://www.threads.net/@kr8.hub)
