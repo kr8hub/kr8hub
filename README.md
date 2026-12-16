@@ -39,11 +39,11 @@ Nosso foco não é apenas entregar layout ou código.
 #### 🤝 Conecte-se com a KR8
 
 [<img alt="Website" src="https://img.shields.io/badge/-Website-000000?style=for-the-badge&logo=safari&logoColor=white"/>](https://www.kr8.com.br/)
-[<img alt="Linkedin" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>](https://linkedin.com/company/kr8-in/)
-[<img alt="Instagram" src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>](https://www.instagram.com/kr8.in)
-[<img alt="Facebook" src="https://img.shields.io/badge/-Facebook-%231877F2?style=for-the-badge&logo=facebook&logoColor=white"/>](https://www.facebook.com/kr8.in)
-[<img alt="Threads" src="https://img.shields.io/badge/-Threads-000000?style=for-the-badge&logo=threads&logoColor=white"/>](https://www.threads.net/@kr8.in)
-[<img alt="WhatsApp" src="https://img.shields.io/badge/-WhatsApp-%2325D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>](https://api.whatsapp.com/send/?phone=556932218500&text=Ol%C3%A1%2C+gostaria+saber+mais+sobre+seus+servi%C3%A7os.&type=phone_number&app_absent=0)
+[<img alt="Linkedin" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>](https://linkedin.com/company/kr8-hub/)
+[<img alt="Instagram" src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>](https://www.instagram.com/kr8.hub)
+[<img alt="Facebook" src="https://img.shields.io/badge/-Facebook-%231877F2?style=for-the-badge&logo=facebook&logoColor=white"/>](https://www.facebook.com/kr8.hub)
+[<img alt="Threads" src="https://img.shields.io/badge/-Threads-000000?style=for-the-badge&logo=threads&logoColor=white"/>](https://www.threads.net/@kr8.hub)
+[<img alt="WhatsApp" src="https://img.shields.io/badge/-WhatsApp-%2325D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>](https://api.whatsapp.com/send/?phone=5511936219607&text=Ol%C3%A1%2C+gostaria+saber+mais+sobre+seus+servi%C3%A7os.&type=phone_number&app_absent=0)
 
 ##
 
